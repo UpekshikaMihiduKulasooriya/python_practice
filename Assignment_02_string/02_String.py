@@ -124,21 +124,54 @@ print(number_of_consonants)
 # exercise 33) Print every character on a new line.
 print("name each letter in a new line","\n".join(name))
 
-# exercise 34) Print every second character.
+# exercise 34) Print characters at even indexes.
+for i in name[::2]:
+    print(i)
 
-# exercise 36)Print characters at even indexes.
-# exercise 37)Print characters at odd indexes.
-# exercise 38)Remove all spaces.
-# exercise 39)Check whether the input is empty.
-# exercise 40)Print the first and last characters.
-# exercise 41)Print the middle character(s).
-# exercise 42)Level 3 – String Methods (41–60)
-# exercise 43)Use split().
-# exercise 44)Join words using join().
-# exercise 45)Use strip().
-# exercise 46)Use lstrip().
-# exercise 47)Use rstrip().
-# exercise 48)Use replace().
-# exercise 49)Use find().
-# exercise 50)Use index().
-# exercise 51)Use count().
+# exercise 35) Print characters at odd indexes.
+for i in name[1::2]:
+    print(i)
+
+# exercise 36) Remove all spaces.
+print("remove space of the name",name.replace(" ",""))
+
+# exercise 37) Check whether the input is empty.
+A=input("enter your name :")
+if len(A)==0:
+    print("your name is empty")
+else:
+    print("your name is not empty")
+
+# exercise 38) Print the first and last characters.
+print("1st letter of name is ",A[0])
+print("last leter of name is  ",A[-1])
+
+# exercise 39) Print the middle character(s).
+import math
+x=math.ceil(len(A)//2)
+print("last leter of name is  ",A[x])
+if len(A)%2==0:
+    print("middle letters of the name is  ",A[x-1],A[x],sep=" ,")
+else:
+    print("middle letter of the name is  ",A[x])
+
+
+# exercise 40) Use split() , join() ,strip() , lstrip() ,rstrip(),replace(),find(),index(),Use count().
+str1=" I love roses very much "
+print("split word in str1 -",str1.split())#['I', 'love', 'roses', 'very', 'much']
+
+print("put __ after every letter of str1 ; ","__".join(str1)) #I__ __l__o__v__e__ __r__o__s__e__s__ __v__e__r__y__ __m__u__c__h
+
+print(str1.strip())
+
+print(str1.lstrip())
+
+print(str1.rstrip())
+
+print("replace love with hate",str1.replace("love","hate"))
+
+print("find where the love is  in str1 :" ,str1.find("love"))#it says where love is and the index of l
+
+print("what is the index of o :",str1.index("o"))#index of 1st "o"
+
+print("how many \"o\" in str1 :",str1.count("o"))
