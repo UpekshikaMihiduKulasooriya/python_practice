@@ -63,11 +63,38 @@ If it starts with +, it should be followed only by digits.
 It should not contain letters or special characters like @, #, _, etc'''
 
 
-# Hide the middle characters of a string with *.
-# Generate initials from a full name.
-# Convert a sentence to camelCase.
-# Convert camelCase to snake_case.
-# Count the frequency of each word in a sentence.
-# Find the longest palindrome inside a string.
-# Build a simple password-strength checker.
-# Build a mini text analyzer that displays:
+
+# exercise 03) Generate name with initials from a full name.
+name = input("Enter your fullname name: ")
+L_name=name.split()
+L_initials=[]
+initials=""
+
+for i in L_name[:-1]:
+    L_initials.append(i[0])
+
+initials=".".join(L_initials)
+
+print(initials.upper()+"."+L_name[-1].title())
+
+
+# exercise 04) Convert a sentence to camelCase.
+sentence = "The quick brown fox jumps over the lazy dog"
+camelcase_sentence =(sentence.title()).replace(" ","")
+print(camelcase_sentence)
+
+# exercise 05) Convert camelCase to snake_case.
+camelcase_sentence="TheQuickBrownFoxJumpsOverTheLazyDog"
+Snake=camelcase_sentence[0]
+for i in camelcase_sentence[1:]:
+    if i.isupper():
+        Snake=Snake+"_"+i
+    else:
+        Snake=Snake+i
+print(Snake)
+
+# exercise 06) Count the frequency of each word in a sentence.
+Sentence1="apple banana apple orange banana apple"
+s=set(Sentence1.split())
+for i in s:
+    print(f"number of {i} in sentence1",Sentence1.count(i))
