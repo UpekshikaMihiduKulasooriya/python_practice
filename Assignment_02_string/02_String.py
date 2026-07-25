@@ -156,7 +156,8 @@ else:
     print("middle letter of the name is  ",A[x])
 
 
-# exercise 40) Use split() , join() ,strip() , lstrip() ,rstrip(),replace(),find(),index(),Use count().
+# exercise 40) Use split() , join() ,strip() , lstrip() ,rstrip(),replace(),find(),index(),count() ,
+# startswith() ,endswith(), isalpha(), isdigit(), isalnum(), isspace(), islower(),isupper(),swapcase() ,casefold().
 str1=" I love roses very much "
 print("split word in str1 -",str1.split())#['I', 'love', 'roses', 'very', 'much']
 
@@ -175,3 +176,28 @@ print("find where the love is  in str1 :" ,str1.find("love"))#it says where love
 print("what is the index of o :",str1.index("o"))#index of 1st "o"
 
 print("how many \"o\" in str1 :",str1.count("o"))
+
+print("str1 is stars with \"lo\" :",str1.startswith("lo"))
+print("str1 is stars with \"I\" :",str1.startswith(" I"))
+
+print("str1 is end with \"lo\" :",str1.endswith("lo"))
+print("str1 is end with \"ch \" :",str1.endswith("ch "))
+
+print("str1 is fully charactor without any space  :",str1.isalpha())
+print("str1 is fully digits :",str1.isdigit())
+
+print("str1 is with charactor and digits without space and any simble :",str1.isalnum())
+
+print("str1 have space between every letter :",str1.isspace())#Checks if every character is a whitespace
+
+print("str1 has all lower case charactors :",str1.islower())
+
+print("str1 has all upper case charactors :",str1.isupper())
+
+print("str1 change upper case to lower case ,lover case to upper case",str1.swapcase())
+
+a="Apple"
+b="APPLE"
+print("a and b is the same word :",a.casefold()==b.casefold())#casefold make the string to a lower case . this mostly uses for compair string when we should not care the case.
+
+
