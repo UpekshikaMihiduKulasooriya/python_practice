@@ -4,9 +4,16 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e8ecf078-b20d-4aa0-8bff-ecbda3d18f7d" name="Changes" comment="complete assignment 02 _ string2">
+    <list default="true" id="e8ecf078-b20d-4aa0-8bff-ecbda3d18f7d" name="Changes" comment="complete assignment 02 _ string3">
+      <change afterPath="$PROJECT_DIR$/Assignment_03_Iterable/Dictionaries.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assignment_03_Iterable/Lists.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assignment_03_Iterable/Sets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assignment_03_Iterable/Tuples.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assignment_03_Iterable/mix.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assignment_04_comprehension/list_comprehension.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/function/function.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/function/function_2.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assignment_02_string/String3.py" beforeDir="false" afterPath="$PROJECT_DIR$/Assignment_02_string/String3.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,6 +42,9 @@
     &quot;accountId&quot;: &quot;ff309750-27f6-4a00-9f43-8e9769818f37&quot;
   }
 }</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4,
   &quot;fromUser&quot;: false
@@ -50,7 +60,11 @@
     "Python.01_variable.executor": "Run",
     "Python.02_String.executor": "Run",
     "Python.02_string2.executor": "Run",
+    "Python.Lists.executor": "Run",
     "Python.String3.executor": "Run",
+    "Python.function.executor": "Run",
+    "Python.function_2.executor": "Run",
+    "Python.list_comprehension.executor": "Run",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -83,7 +97,7 @@
       <updated>1784650927224</updated>
       <workItem from="1784650928403" duration="4063000" />
       <workItem from="1784686331672" duration="25709000" />
-      <workItem from="1784943727296" duration="36546000" />
+      <workItem from="1784943727296" duration="74730000" />
     </task>
     <task id="LOCAL-00001" summary="complete assignment 01 _ variable">
       <option name="closed" value="true" />
@@ -157,7 +171,15 @@
       <option name="project" value="LOCAL" />
       <updated>1784978513269</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="complete assignment 02 _ string3">
+      <option name="closed" value="true" />
+      <created>1784991753678</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1784991753678</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -169,7 +191,8 @@
     <MESSAGE value="complete assignment 02 _ variable" />
     <MESSAGE value="complete assignment 02 _ string" />
     <MESSAGE value="complete assignment 02 _ string2" />
-    <option name="LAST_COMMIT_MESSAGE" value="complete assignment 02 _ string2" />
+    <MESSAGE value="complete assignment 02 _ string3" />
+    <option name="LAST_COMMIT_MESSAGE" value="complete assignment 02 _ string3" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -184,14 +207,23 @@
           <line>109</line>
           <option name="timeStamp" value="3" />
         </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/function/function.py</url>
+          <line>161</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Python_Practice$02_String.coverage" NAME="02_String Coverage Results" MODIFIED="1784795058661" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Assignment_02_string" />
     <SUITE FILE_PATH="coverage/Python_Practice$String3.coverage" NAME="String3 Coverage Results" MODIFIED="1784989599531" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Assignment_02_string" />
+    <SUITE FILE_PATH="coverage/Python_Practice$function_2.coverage" NAME="function_2 Coverage Results" MODIFIED="1785310568539" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/function" />
     <SUITE FILE_PATH="coverage/Python_Practice$01_variable.coverage" NAME="01_variable Coverage Results" MODIFIED="1784651363638" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Assignment_01_variable" />
+    <SUITE FILE_PATH="coverage/Python_Practice$list_comprehension.coverage" NAME="list_comprehension Coverage Results" MODIFIED="1785124060186" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Assignment_04_comprehension" />
     <SUITE FILE_PATH="coverage/Python_Practice$02_string2.coverage" NAME="02_string2 Coverage Results" MODIFIED="1784966689294" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Assignment_02_string" />
+    <SUITE FILE_PATH="coverage/Python_Practice$Lists.coverage" NAME="Lists Coverage Results" MODIFIED="1785040466618" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Assignment_03_Iterable" />
+    <SUITE FILE_PATH="coverage/Python_Practice$function.coverage" NAME="function Coverage Results" MODIFIED="1785305106128" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/function" />
     <SUITE FILE_PATH="coverage/Python_Practice$main.coverage" NAME="main Coverage Results" MODIFIED="1784991636585" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../PythonProject1" />
   </component>
 </project>
